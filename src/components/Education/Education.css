@@ -1,0 +1,66 @@
+.education{
+    padding:100px 10%;
+    background:#0F172A;
+    color:white;
+    text-align:center;
+}
+
+.education h2{
+    font-size:45px;
+    color:#38BDF8;
+    margin-bottom:60px;
+}
+
+.education-container{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+gap:30px;
+
+}
+
+.edu-card{
+
+background:#1E293B;
+
+padding:30px;
+
+border-radius:15px;
+
+transition:.4s;
+
+}
+
+.edu-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 0 20px rgba(56,189,248,.5);
+
+}
+
+.edu-card h3{
+
+color:#38BDF8;
+
+margin-bottom:15px;
+
+}
+
+.edu-card h4{
+
+margin-bottom:15px;
+
+color:#E2E8F0;
+
+}
+
+.edu-card p{
+
+line-height:1.8;
+
+color:#CBD5E1;
+
+}

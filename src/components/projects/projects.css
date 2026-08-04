@@ -1,0 +1,162 @@
+.projects{
+    padding:100px 10%;
+    background:#111827;
+    color:white;
+    text-align:center;
+}
+
+.projects h2{
+    font-size:45px;
+    color:#38BDF8;
+}
+
+.projects-subtitle{
+    color:#CBD5E1;
+    margin:15px 0 50px;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.project-card {
+  background: #1f2a3c;
+  border-radius: 15px;
+  padding: 35px;
+  text-align: center;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px #38bdf8;
+}
+
+.project-card h3 {
+  color: #38bdf8;
+  font-size: 24px;
+}
+.project-card h4{
+    color:#94A3B8;
+    margin-bottom:10px;
+}
+
+.status{
+    display:inline-block;
+    background:#2563EB;
+    color:white;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+.project-card p{
+    line-height:1.7;
+    color:#CBD5E1;
+    margin-bottom:25px;
+}
+
+.project-card button{
+    background:#38BDF8;
+    color:black;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.project-card button:hover{
+    background:white;
+}
+.tech-badge{
+    display:inline-block;
+    background:#2563EB;
+    color:white;
+    padding:8px 18px;
+    border-radius:20px;
+    margin:15px 0;
+    font-size:14px;
+    font-weight:bold;
+}
+
+.project-card{
+    background:#1E293B;
+    padding:30px;
+    border-radius:15px;
+    text-align:left;
+
+    transition:0.3s ease;
+    cursor:pointer;
+}
+
+.project-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:5px;
+    background:#38BDF8;
+}
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(56,189,248,.4);
+}
+.project-image{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.project-buttons{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+}
+
+.demo-btn{
+
+    background:#38BDF8;
+    color:black;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.github-btn{
+
+    background:#0F172A;
+    color:white;
+    border:1px solid #38BDF8;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.demo-btn:hover{
+
+    background:white;
+}
+
+.github-btn:hover{
+
+    background:#38BDF8;
+    color:black;
+}
+
+.project-image:hover{
+
+    transform:scale(1.03);
+    transition:.4s;
+}
